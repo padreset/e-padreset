@@ -1,0 +1,3 @@
+v1.2.2:
+- CW-6500A and CW-C6500A are recognised as maintenance-box printers, so the app explains that the box chip cannot be reset over USB instead of looking for a write key
+- The Discord invite in the model report dialog is permanent again; the previous one had expired

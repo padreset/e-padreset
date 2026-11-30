@@ -50,7 +50,7 @@ internal const val REPO_URL = "https://github.com/padreset/e-padreset"
 internal val REPORT_REPO_URL: String? = "https://github.com/padreset/e-padreset"
 
 /** Opened by the user's browser/Discord app, never by an in-app network client. */
-internal const val COMMUNITY_URL = "https://discord.gg/8PHVDBm6W"
+internal const val COMMUNITY_URL = "https://discord.gg/ym2mvRCHgH"
 
 /**
  * Where releases are published, or null while there is nowhere to publish them.
