@@ -48,8 +48,8 @@
   COVERAGE
 
   The list below is reinkpy's complete platen-only classification (313 models),
-  not just the intersection with our own catalog, plus 17 models added by hand
-  from Epson documentation for 330 in total. Only models also present in
+  not just the intersection with our own catalog, plus 19 models added by hand
+  from Epson documentation for 332 in total. Only models also present in
   devices.xml open a catalogued session; the rest are kept so this file stays
   a faithful copy of the source. A printer missing from devices.xml is still
   classified from this list by its IEEE 1284 MDL. Stylus Pro 7890, 7900,
@@ -57,13 +57,15 @@
   for maintenance tank C12C890191, the fill level lives on the tank chip, and
   the MDL they report is "Stylus Pro NNNN".
 
-  Regenerating with scripts/sync-model-data.mjs keeps the 17: the script
+  Regenerating with scripts/sync-model-data.mjs keeps the 19: the script
   preserves every committed model upstream does not produce, instead of
   overwriting the file wholesale.
 
   NOTE: XML comments may not contain a double hyphen, so no dash underlines.
 -->
 <maintenanceBoxes>
+    <model>CW-6500A</model>
+    <model>CW-C6500A</model>
     <model>EC-4020</model>
     <model>EC-4030</model>
     <model>EC-4040</model>
